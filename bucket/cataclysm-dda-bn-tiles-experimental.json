@@ -1,12 +1,12 @@
 {
-    "version": "2026-12-03",
+    "version": "2026-12-04",
     "description": "Cataclysm: Bright Nights is a roguelike with sci-fi elements set in a post-apocalyptic world.",
     "homepage": "https://github.com/cataclysmbn/Cataclysm-BN",
     "license": "CC-BY-SA-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cataclysmbn/Cataclysm-BN/releases/download/2026-12-03/cbn-windows-tiles-x64-msvc-2026-12-03.zip",
-            "hash": "f09f4799ec319656580a75a1bb70415432be904e086a651a9d3c1d2ad91a9c3b"
+            "url": "https://github.com/cataclysmbn/Cataclysm-BN/releases/download/2026-12-04/cbn-windows-tiles-x64-msvc-2026-12-04.zip",
+            "hash": "b5d38af5b36e14a40e52ce884cb8416f84b4b3602add7adfb1a1b9d77e33a177"
         }
     },
     "shortcuts": [
