@@ -1,0 +1,31 @@
+{
+    "version": "0.7.8",
+    "description": "A Markdown reader and editor.",
+    "homepage": "https://github.com/yakoye/Shazao-markdown",
+    "license": "UNLICENSED",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/yakoye/Shazao-markdown/releases/download/v0.7.8/Shazao-v0.7.8-win64.zip",
+            "hash": "ae7d2823cca1c44a455b85dab9db4ec52e92fe7cf3e750a1a1c8734d5d25776f",
+            "extract_dir": "v0.7.8-win64"
+        }
+    },
+    "shortcuts": [
+        [
+            "Shazao-markdown.exe",
+            "Shazao Markdown"
+        ]
+    ],
+    "persist": "Shazao-data",
+    "checkver": {
+        "github": "https://github.com/yakoye/Shazao-markdown"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/yakoye/Shazao-markdown/releases/download/v$version/Shazao-v$version-win64.zip",
+                "extract_dir": "v$version-win64"
+            }
+        }
+    }
+}
